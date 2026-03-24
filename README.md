@@ -29,6 +29,7 @@ Become a 10x Vibe Coder with this awesome guide to vibe coding. This repository 
 Whether you're using Cursor, windsurf, lovable or other AI tools, these guidelines help you maintain clarity, avoid common pitfalls, and build high-quality code iteratively.
 
 ## What is Vibe Coding?
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 Vibe coding is a mindset for AI assisted development where you "vibe" with the AI; leveraging its strengths while guiding it with clear instructions and iterative refinements. It's about creating a smooth workflow that feels natural, reduces errors, and increases your coding speed.
 
